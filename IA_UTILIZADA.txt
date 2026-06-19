@@ -1,8 +1,0 @@
-Herramienta utilizada
-GitHub Copilot
-
-Prompt utilizado
-"Mejora visualmente este formulario HTML utilizando CSS moderno y diseño responsivo, aplicando colores institucionales para la simulación de TeslaSys."
-
-Resultado aplicado
-Se añadieron bordes suavizados a los campos del formulario, un menú superior estilizado de color azul oscuro institucional y un diseño de tabla de datos legible.

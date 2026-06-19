@@ -8,7 +8,6 @@
 </head>
 <body>
 
-    <!-- MENÚ / ENCABEZADO (Estilo simple como el práctico anterior) -->
     <nav>
         <h2>TeslaSys Chile</h2>
         <ul>
@@ -16,11 +15,10 @@
         </ul>
     </nav>
 
-    <!-- FORMULARIO DE REGISTRO -->
     <section>
         <h2>Nueva Solicitud de Soporte</h2>
         <form id="supportForm">
-            <input type="text" id="nombre" placeholder="Nombre del colaborador">
+            <input type="text" id="nombre" placeholder="Nombre completo">
             <input type="text" id="correo" placeholder="Correo electrónico">
             <input type="text" id="area" placeholder="Área de trabajo">
             
@@ -34,16 +32,13 @@
             
             <textarea id="descripcion" placeholder="Descripción del problema" rows="4"></textarea>
             
-            <!-- Botones con onclick simple -->
             <button type="button" onclick="registrar()">Registrar Solicitud</button>
             <button type="button" onclick="limpiar()">Limpiar Formulario</button>
         </form>
         
-        <!-- Contenedor simple para mensajes de éxito/error -->
         <p id="mensajeFeedback" style="text-align: center; font-weight: bold;"></p>
     </section>
 
-    <!-- TABLA DE REGISTROS -->
     <section>
         <h2>Solicitudes Registradas</h2>
         <table id="tablaSolicitudes" border="1" style="width: 100%; border-collapse: collapse; margin-top: 15px;">
@@ -56,9 +51,7 @@
                     <th>Descripción</th>
                 </tr>
             </thead>
-            <tbody id="tbodySolicitudes">
-                <!-- Se llena con JS -->
-            </tbody>
+            <tbody id="tbodySolicitudes"></tbody>
         </table>
         <p style="text-align: right; margin-top: 10px; font-weight: bold;">
             Total de solicitudes registradas: <span id="totalCount">0</span>
