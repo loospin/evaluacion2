@@ -25,11 +25,11 @@ El desarrollo se enfoca en mantener una estructura lineal y limpia, utilizando l
 
 ## Archivos del Proyecto
 
-- index.html: Define la estructura general de la pagina.
+-index.html: Define la estructura general de la pagina.
 - style.css: Define el aspecto visual y la paleta de colores.
-- script.js: Contiene el algoritmo de validacion y el control de la tabla.
+-script.js: Contiene el algoritmo de validacion y el control de la tabla.
 - IA_UTILIZADA.txt: Declaracion del uso de la herramienta de inteligencia artificial y el prompt utilizado para las mejoras.
-- enlace_github.txt: Archivo de texto plano con el enlace al repositorio publico del proyecto.
+-enlace_github.txt: Archivo de texto plano con el enlace al repositorio publico del proyecto.
 
 ## Instrucciones de Uso
 
